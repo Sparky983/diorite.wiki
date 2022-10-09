@@ -1,6 +1,4 @@
-<p style="color: red;">
 Warning: Documentation is still being developed.
-</p>
 
 # Diorite
 
